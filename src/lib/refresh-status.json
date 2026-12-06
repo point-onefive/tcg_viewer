@@ -1,6 +1,6 @@
 {
-  "status": "partial",
-  "startedAt": "2026-12-05T03:00:01Z",
-  "finishedAt": "2026-12-05T03:22:24Z",
-  "failures": ["Pokémon pricing failed (exit 1)"]
+  "status": "ok",
+  "startedAt": "2026-12-06T03:00:01Z",
+  "finishedAt": "2026-12-06T04:04:46Z",
+  "failures": []
 }
